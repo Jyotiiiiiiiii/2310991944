@@ -1,0 +1,7 @@
+frontend/*.log
+notification_app_fe/*.log
+notification_app_be/*.log
+node_modules/
+dist/
+.env
+.env.*

@@ -1,0 +1,9 @@
+{
+  "name": "notification-app-be",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "stage6": "node stage6_priority_inbox.js"
+  },
+  "dependencies": {}
+}
